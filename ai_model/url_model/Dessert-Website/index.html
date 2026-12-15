@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Şirniyyat Dükanı</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <main class="products-section">
+
+            <h1>Şirniyyatlar</h1>
+
+            <div id="products" class="products-grid"></div>
+
+        </main>
+        <aside class="cart" aria-label="Sifariş səbəti">
+
+            <h2>
+                Səbətim (<span id="cart-count">0</span>)
+            </h2>
+
+            <div id="cart-items" aria-live="polite">
+
+                <div class="empty-cart">
+                    <img
+                        src="https://cdn-icons-png.flaticon.com/512/11329/11329060.png"
+                        alt=""
+                    >
+                    <p>Səbətiniz hələ boşdur.</p>
+                </div>
+
+            </div>
+
+            <div class="total">
+
+                <span>Ümumi məbləğ</span>
+
+                <strong id="total">0.00 ₼</strong>
+
+            </div>
+
+            <div class="delivery">
+
+                <span>🌱</span>
+                Bu sifariş ekoloji təmiz çatdırılmadır.
+
+            </div>
+
+            <button
+                id="confirm-order"
+                class="confirm-btn"
+                type="button"
+                disabled
+            >
+                Sifarişi təsdiqlə
+            </button>
+
+        </aside>
+
+    </div>
+
+    <div
+        id="modal"
+        class="modal hidden"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="modal-title"
+        aria-describedby="modal-description"
+    >
+
+        <div class="modal-content">
+
+            <div class="success-icon">✓</div>
+
+            <h2 id="modal-title">Sifariş təsdiqləndi!</h2>
+
+            <p id="modal-description">
+                Ümid edirik ki, sifarişinizdən zövq alacaqsınız!
+            </p>
+
+            <!-- Sifarişin detalları -->
+            <div id="order-summary"></div>
+
+            <!-- Ümumi qiymət -->
+            <div class="modal-total">
+
+                <span>Ümumi məbləğ</span>
+
+                <strong id="modal-total">0.00 ₼</strong>
+
+            </div>
+
+            <button
+                id="new-order"
+                class="confirm-btn"
+                type="button"
+            >
+                Yeni sifarişə başla
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
